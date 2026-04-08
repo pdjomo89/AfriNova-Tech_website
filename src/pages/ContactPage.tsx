@@ -1,8 +1,11 @@
+import { useState } from 'react';
 import { PageHero } from '@/components/PageHero';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
-import { Mail, MapPin, Phone, Clock } from 'lucide-react';
+import { Mail, MapPin, Phone, Clock, CheckCircle } from 'lucide-react';
 import contactBg from '@/assets/contact-bg.jpg';
+
+const FORMSPREE_URL = 'https://formspree.io/f/mreovzvg';
 
 const contactInfo = [
   {
@@ -32,6 +35,29 @@ const contactInfo = [
 ];
 
 export function ContactPage() {
+  const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle');
+
+  async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    setStatus('sending');
+    const form = e.currentTarget;
+    try {
+      const res = await fetch(FORMSPREE_URL, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { Accept: 'application/json' },
+      });
+      if (res.ok) {
+        setStatus('sent');
+        form.reset();
+      } else {
+        setStatus('error');
+      }
+    } catch {
+      setStatus('error');
+    }
+  }
+
   return (
     <>
       <PageHero
@@ -72,9 +98,19 @@ export function ContactPage() {
           <Card>
             <CardContent className="p-8">
               <h2 className="text-2xl font-bold mb-6">Send us a message</h2>
+              {status === 'sent' ? (
+                <div className="flex flex-col items-center gap-3 py-8 text-center">
+                  <CheckCircle className="h-12 w-12 text-primary" />
+                  <h3 className="text-xl font-semibold">Message Sent!</h3>
+                  <p className="text-muted-foreground">Thank you for reaching out. We'll get back to you shortly.</p>
+                  <Button className="mt-4" onClick={() => setStatus('idle')}>
+                    Send Another Message
+                  </Button>
+                </div>
+              ) : (
               <form
                 className="space-y-5"
-                onSubmit={(e) => e.preventDefault()}
+                onSubmit={handleSubmit}
               >
                 <div className="grid gap-5 sm:grid-cols-2">
                   <div>
@@ -86,7 +122,9 @@ export function ContactPage() {
                     </label>
                     <input
                       id="firstName"
+                      name="firstName"
                       type="text"
+                      required
                       placeholder="John"
                       className="w-full rounded-md border bg-background px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-primary"
                     />
@@ -100,7 +138,9 @@ export function ContactPage() {
                     </label>
                     <input
                       id="lastName"
+                      name="lastName"
                       type="text"
+                      required
                       placeholder="Doe"
                       className="w-full rounded-md border bg-background px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-primary"
                     />
@@ -115,7 +155,9 @@ export function ContactPage() {
                   </label>
                   <input
                     id="email"
+                    name="email"
                     type="email"
+                    required
                     placeholder="you@company.com"
                     className="w-full rounded-md border bg-background px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-primary"
                   />
@@ -129,6 +171,7 @@ export function ContactPage() {
                   </label>
                   <input
                     id="company"
+                    name="company"
                     type="text"
                     placeholder="Your company name"
                     className="w-full rounded-md border bg-background px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-primary"
@@ -143,6 +186,7 @@ export function ContactPage() {
                   </label>
                   <select
                     id="service"
+                    name="service"
                     className="w-full rounded-md border bg-background px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-primary"
                   >
                     <option value="">Select a service</option>
@@ -162,15 +206,21 @@ export function ContactPage() {
                   </label>
                   <textarea
                     id="message"
+                    name="message"
                     rows={5}
+                    required
                     placeholder="Tell us about your project and how we can help..."
                     className="w-full rounded-md border bg-background px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-primary"
                   />
                 </div>
-                <Button type="submit" className="w-full" size="lg">
-                  Send Message
+                {status === 'error' && (
+                  <p className="text-sm text-red-600">Something went wrong. Please try again or email us directly.</p>
+                )}
+                <Button type="submit" className="w-full" size="lg" disabled={status === 'sending'}>
+                  {status === 'sending' ? 'Sending...' : 'Send Message'}
                 </Button>
               </form>
+              )}
             </CardContent>
           </Card>
         </div>
