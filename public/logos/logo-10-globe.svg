@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 140" fill="none">
+  <!-- Logo 10: Globe with network mesh -->
+  <g transform="translate(8, 8)">
+    <!-- Globe circle -->
+    <circle cx="60" cy="60" r="52" fill="#0d3320" stroke="#22c55e" stroke-width="2.5"/>
+    <!-- Globe latitude lines -->
+    <ellipse cx="60" cy="60" rx="52" ry="18" fill="none" stroke="#22c55e" stroke-width="0.8" opacity="0.25"/>
+    <ellipse cx="60" cy="60" rx="52" ry="38" fill="none" stroke="#22c55e" stroke-width="0.8" opacity="0.25"/>
+    <!-- Globe longitude lines -->
+    <ellipse cx="60" cy="60" rx="18" ry="52" fill="none" stroke="#22c55e" stroke-width="0.8" opacity="0.25"/>
+    <ellipse cx="60" cy="60" rx="38" ry="52" fill="none" stroke="#22c55e" stroke-width="0.8" opacity="0.25"/>
+    <!-- Center vertical/horizontal -->
+    <line x1="8" y1="60" x2="112" y2="60" stroke="#22c55e" stroke-width="0.6" opacity="0.2"/>
+    <line x1="60" y1="8" x2="60" y2="112" stroke="#22c55e" stroke-width="0.6" opacity="0.2"/>
+    <!-- Data center nodes around the globe -->
+    <circle cx="30" cy="35" r="5" fill="#22c55e"/>
+    <circle cx="85" cy="30" r="5" fill="#4ade80"/>
+    <circle cx="95" cy="65" r="5" fill="#22c55e"/>
+    <circle cx="70" cy="90" r="5" fill="#4ade80"/>
+    <circle cx="35" cy="85" r="5" fill="#22c55e"/>
+    <circle cx="20" cy="60" r="5" fill="#4ade80"/>
+    <circle cx="60" cy="45" r="4" fill="#22c55e"/>
+    <!-- Network connections -->
+    <line x1="30" y1="35" x2="85" y2="30" stroke="#86efac" stroke-width="1.2" opacity="0.5"/>
+    <line x1="85" y1="30" x2="95" y2="65" stroke="#86efac" stroke-width="1.2" opacity="0.5"/>
+    <line x1="95" y1="65" x2="70" y2="90" stroke="#86efac" stroke-width="1.2" opacity="0.5"/>
+    <line x1="70" y1="90" x2="35" y2="85" stroke="#86efac" stroke-width="1.2" opacity="0.5"/>
+    <line x1="35" y1="85" x2="20" y2="60" stroke="#86efac" stroke-width="1.2" opacity="0.5"/>
+    <line x1="20" y1="60" x2="30" y2="35" stroke="#86efac" stroke-width="1.2" opacity="0.5"/>
+    <!-- Cross connections -->
+    <line x1="30" y1="35" x2="60" y2="45" stroke="#22c55e" stroke-width="0.8" opacity="0.3"/>
+    <line x1="85" y1="30" x2="60" y2="45" stroke="#22c55e" stroke-width="0.8" opacity="0.3"/>
+    <line x1="20" y1="60" x2="60" y2="45" stroke="#22c55e" stroke-width="0.8" opacity="0.3"/>
+    <line x1="95" y1="65" x2="60" y2="45" stroke="#22c55e" stroke-width="0.8" opacity="0.3"/>
+  </g>
+  <text x="135" y="58" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="44" fill="#1a1a2e">Afri</text>
+  <text x="215" y="58" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="44" fill="#22c55e">Nova</text>
+  <text x="315" y="58" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="44" fill="#1a1a2e"> Tech</text>
+  <text x="135" y="84" font-family="system-ui, -apple-system, sans-serif" font-weight="400" font-size="13" fill="#6b7280" letter-spacing="4">GLOBAL IT PROVIDER</text>
+</svg>

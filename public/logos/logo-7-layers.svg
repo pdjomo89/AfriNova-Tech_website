@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 140" fill="none">
+  <!-- Logo 7: Infrastructure stack layers -->
+  <g transform="translate(10, 12)">
+    <!-- Bottom layer - Infrastructure -->
+    <path d="M55 95 L105 75 L55 55 L5 75 Z" fill="#1a1a2e" stroke="#22c55e" stroke-width="2"/>
+    <!-- Middle layer - Platform -->
+    <path d="M55 75 L105 55 L55 35 L5 55 Z" fill="#0d3320" stroke="#22c55e" stroke-width="2"/>
+    <!-- Top layer - Application -->
+    <path d="M55 55 L105 35 L55 15 L5 35 Z" fill="#22c55e" opacity="0.8" stroke="#22c55e" stroke-width="2"/>
+    <!-- Dots on top layer -->
+    <circle cx="55" cy="28" r="3" fill="white"/>
+    <circle cx="40" cy="35" r="2" fill="white" opacity="0.7"/>
+    <circle cx="70" cy="35" r="2" fill="white" opacity="0.7"/>
+    <!-- Dots on middle layer -->
+    <circle cx="55" cy="48" r="2.5" fill="#4ade80"/>
+    <circle cx="38" cy="55" r="2" fill="#4ade80" opacity="0.7"/>
+    <circle cx="72" cy="55" r="2" fill="#4ade80" opacity="0.7"/>
+    <!-- Dots on bottom layer -->
+    <circle cx="55" cy="68" r="2.5" fill="#22c55e"/>
+    <circle cx="38" cy="75" r="2" fill="#22c55e" opacity="0.7"/>
+    <circle cx="72" cy="75" r="2" fill="#22c55e" opacity="0.7"/>
+    <!-- Layer labels -->
+    <text x="30" y="108" font-family="system-ui, sans-serif" font-size="8" fill="#6b7280">IaaS · PaaS · SaaS</text>
+  </g>
+  <text x="130" y="55" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="42">
+    <tspan fill="#1a1a2e">Afri</tspan><tspan fill="#22c55e">Nova</tspan><tspan fill="#1a1a2e"> Tech</tspan>
+  </text>
+  <text x="130" y="82" font-family="system-ui, -apple-system, sans-serif" font-weight="400" font-size="12" fill="#6b7280" letter-spacing="3">INFRASTRUCTURE · PLATFORM · RELIABILITY</text>
+</svg>

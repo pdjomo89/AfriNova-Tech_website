@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 140" fill="none">
+  <!-- Logo 2: Cloud + server stack -->
+  <g transform="translate(8, 12)">
+    <!-- Cloud shape -->
+    <path d="M25 65 C15 65, 8 56, 10 48 C12 38, 22 32, 30 34 C32 24, 42 18, 54 20 C64 22, 72 30, 72 38 C80 36, 90 42, 90 52 C90 60, 84 65, 76 65 Z" fill="#0d3320" stroke="#22c55e" stroke-width="2.5"/>
+    <!-- Server rack lines inside cloud -->
+    <rect x="32" y="40" width="38" height="8" rx="2" fill="#1a1a2e" stroke="#22c55e" stroke-width="1.2"/>
+    <rect x="32" y="50" width="38" height="8" rx="2" fill="#1a1a2e" stroke="#22c55e" stroke-width="1.2"/>
+    <!-- Server LEDs -->
+    <circle cx="38" cy="44" r="2" fill="#22c55e"/>
+    <circle cx="44" cy="44" r="2" fill="#4ade80"/>
+    <circle cx="50" cy="44" r="2" fill="#22c55e"/>
+    <circle cx="38" cy="54" r="2" fill="#4ade80"/>
+    <circle cx="44" cy="54" r="2" fill="#22c55e"/>
+    <circle cx="50" cy="54" r="2" fill="#4ade80"/>
+    <!-- Network lines going down from cloud -->
+    <line x1="40" y1="65" x2="30" y2="85" stroke="#22c55e" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="51" y1="65" x2="51" y2="85" stroke="#22c55e" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="62" y1="65" x2="72" y2="85" stroke="#22c55e" stroke-width="1.5" stroke-linecap="round"/>
+    <!-- Endpoint nodes -->
+    <circle cx="30" cy="85" r="4" fill="#22c55e"/>
+    <circle cx="51" cy="85" r="4" fill="#4ade80"/>
+    <circle cx="72" cy="85" r="4" fill="#22c55e"/>
+    <!-- Connection between endpoints -->
+    <line x1="30" y1="85" x2="51" y2="85" stroke="#22c55e" stroke-width="1" opacity="0.4"/>
+    <line x1="51" y1="85" x2="72" y2="85" stroke="#22c55e" stroke-width="1" opacity="0.4"/>
+    <!-- Pipeline arrows under endpoints -->
+    <path d="M22 95 L30 90 L38 95" stroke="#4ade80" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+    <path d="M43 95 L51 90 L59 95" stroke="#4ade80" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+    <path d="M64 95 L72 90 L80 95" stroke="#4ade80" stroke-width="1.2" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- Text -->
+  <text x="125" y="55" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="40" fill="#1a1a2e">AFRI</text>
+  <text x="218" y="55" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="40" fill="#22c55e">NOVA</text>
+  <text x="125" y="88" font-family="system-ui, -apple-system, sans-serif" font-weight="300" font-size="28" fill="#1a1a2e" letter-spacing="12">TECH</text>
+</svg>

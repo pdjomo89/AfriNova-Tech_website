@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Logo 4: Favicon — terminal + network nodes -->
+  <rect x="4" y="4" width="112" height="112" rx="22" fill="#1a1a2e" stroke="#22c55e" stroke-width="1.5"/>
+  <!-- Terminal window frame -->
+  <rect x="18" y="22" width="84" height="60" rx="8" fill="#0d1117" stroke="#22c55e" stroke-width="1.5"/>
+  <!-- Title bar dots -->
+  <circle cx="30" cy="32" r="3" fill="#ef4444" opacity="0.8"/>
+  <circle cx="40" cy="32" r="3" fill="#eab308" opacity="0.8"/>
+  <circle cx="50" cy="32" r="3" fill="#22c55e" opacity="0.8"/>
+  <!-- Terminal prompt lines -->
+  <text x="26" y="52" font-family="'Courier New', monospace" font-size="12" fill="#22c55e">$ deploy</text>
+  <text x="26" y="66" font-family="'Courier New', monospace" font-size="12" fill="#4ade80">&#10003; success</text>
+  <!-- Network nodes below terminal -->
+  <circle cx="35" cy="98" r="4" fill="#22c55e"/>
+  <circle cx="60" cy="98" r="4" fill="#4ade80"/>
+  <circle cx="85" cy="98" r="4" fill="#22c55e"/>
+  <line x1="35" y1="98" x2="60" y2="98" stroke="#22c55e" stroke-width="1.5"/>
+  <line x1="60" y1="98" x2="85" y2="98" stroke="#22c55e" stroke-width="1.5"/>
+  <!-- Lines connecting terminal to nodes -->
+  <line x1="40" y1="82" x2="35" y2="94" stroke="#22c55e" stroke-width="1" opacity="0.5"/>
+  <line x1="60" y1="82" x2="60" y2="94" stroke="#22c55e" stroke-width="1" opacity="0.5"/>
+  <line x1="80" y1="82" x2="85" y2="94" stroke="#22c55e" stroke-width="1" opacity="0.5"/>
+</svg>

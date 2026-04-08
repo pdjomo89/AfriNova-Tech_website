@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 140" fill="none">
+  <!-- Logo 9: Linux terminal with git branch -->
+  <g transform="translate(5, 8)">
+    <!-- Terminal window -->
+    <rect x="5" y="5" width="110" height="85" rx="10" fill="#1a1a2e" stroke="#22c55e" stroke-width="2"/>
+    <!-- Title bar -->
+    <rect x="5" y="5" width="110" height="18" rx="10" fill="#0d3320"/>
+    <rect x="5" y="15" width="110" height="8" fill="#0d3320"/>
+    <!-- Window dots -->
+    <circle cx="18" cy="14" r="3" fill="#ef4444" opacity="0.8"/>
+    <circle cx="28" cy="14" r="3" fill="#eab308" opacity="0.8"/>
+    <circle cx="38" cy="14" r="3" fill="#22c55e" opacity="0.8"/>
+    <!-- Terminal content -->
+    <text x="14" y="38" font-family="'Courier New', monospace" font-size="9" fill="#22c55e">$ git checkout main</text>
+    <text x="14" y="50" font-family="'Courier New', monospace" font-size="9" fill="#4ade80">Switched to 'main'</text>
+    <text x="14" y="62" font-family="'Courier New', monospace" font-size="9" fill="#22c55e">$ terraform apply</text>
+    <text x="14" y="74" font-family="'Courier New', monospace" font-size="9" fill="#4ade80">Apply complete! 42</text>
+    <text x="14" y="82" font-family="'Courier New', monospace" font-size="9" fill="#4ade80">resources added.</text>
+    <!-- Blinking cursor -->
+    <rect x="14" y="87" width="5" height="2" fill="#22c55e" opacity="0.9"/>
+    <!-- Git branch visualization on right side -->
+    <circle cx="108" cy="102" r="3.5" fill="#22c55e"/>
+    <circle cx="108" cy="112" r="3.5" fill="#4ade80"/>
+    <circle cx="98" cy="107" r="3" fill="#22c55e"/>
+    <line x1="108" y1="102" x2="108" y2="112" stroke="#22c55e" stroke-width="1.5"/>
+    <path d="M108 102 C104 102, 98 104, 98 107" stroke="#4ade80" stroke-width="1.5" fill="none"/>
+  </g>
+  <text x="140" y="55" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="42">
+    <tspan fill="#1a1a2e">Afri</tspan><tspan fill="#22c55e">Nova</tspan><tspan fill="#1a1a2e"> Tech</tspan>
+  </text>
+  <text x="140" y="82" font-family="system-ui, -apple-system, sans-serif" font-weight="400" font-size="13" fill="#6b7280" letter-spacing="4">LINUX · DEVOPS · CLOUD · SRE</text>
+</svg>
