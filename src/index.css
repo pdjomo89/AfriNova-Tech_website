@@ -2,51 +2,58 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 @import "@fontsource-variable/geist";
+@import "@fontsource-variable/space-grotesk";
 
 @custom-variant dark (&:is(.dark *));
 
 @layer base {
   :root {
-    --background: oklch(0.985 0.002 155);
-    --foreground: oklch(0.145 0.02 155);
+    --background: oklch(0.985 0.008 85);
+    --foreground: oklch(0.17 0.02 160);
     --card: oklch(1 0 0);
-    --card-foreground: oklch(0.145 0.02 155);
+    --card-foreground: oklch(0.17 0.02 160);
     --popover: oklch(1 0 0);
-    --popover-foreground: oklch(0.145 0.02 155);
-    --primary: oklch(0.55 0.17 155);
-    --primary-foreground: oklch(0.985 0 0);
-    --secondary: oklch(0.96 0.01 155);
-    --secondary-foreground: oklch(0.205 0.02 155);
-    --muted: oklch(0.96 0.01 155);
-    --muted-foreground: oklch(0.5 0.02 155);
-    --accent: oklch(0.65 0.2 45);
-    --accent-foreground: oklch(0.2 0.02 45);
+    --popover-foreground: oklch(0.17 0.02 160);
+    --primary: oklch(0.54 0.13 160);
+    --primary-foreground: oklch(0.985 0.008 85);
+    --secondary: oklch(0.96 0.015 85);
+    --secondary-foreground: oklch(0.22 0.02 160);
+    --muted: oklch(0.955 0.012 85);
+    --muted-foreground: oklch(0.5 0.03 155);
+    --accent: oklch(0.72 0.17 50);
+    --accent-foreground: oklch(0.2 0.02 50);
+    --highlight: oklch(0.78 0.13 85);
+    --highlight-foreground: oklch(0.22 0.03 85);
+    --surface-dark: oklch(0.16 0.035 158);
     --destructive: oklch(0.577 0.245 27.325);
-    --border: oklch(0.9 0.01 155);
-    --input: oklch(0.9 0.01 155);
-    --ring: oklch(0.55 0.17 155);
+    --border: oklch(0.9 0.015 85);
+    --input: oklch(0.9 0.015 85);
+    --ring: oklch(0.54 0.13 160);
     --radius: 0.625rem;
   }
 
   .dark {
-    --background: oklch(0.12 0.02 155);
-    --foreground: oklch(0.96 0.01 155);
-    --card: oklch(0.17 0.02 155);
-    --card-foreground: oklch(0.96 0.01 155);
-    --popover: oklch(0.17 0.02 155);
-    --popover-foreground: oklch(0.96 0.01 155);
-    --primary: oklch(0.65 0.2 155);
-    --primary-foreground: oklch(0.1 0.02 155);
-    --secondary: oklch(0.22 0.02 155);
-    --secondary-foreground: oklch(0.96 0.01 155);
-    --muted: oklch(0.22 0.02 155);
-    --muted-foreground: oklch(0.65 0.02 155);
-    --accent: oklch(0.7 0.18 45);
-    --accent-foreground: oklch(0.15 0.02 45);
+    --background: oklch(0.17 0.02 160);
+    --foreground: oklch(0.96 0.012 85);
+    --card: oklch(0.22 0.025 160);
+    --card-foreground: oklch(0.96 0.012 85);
+    --popover: oklch(0.22 0.025 160);
+    --popover-foreground: oklch(0.96 0.012 85);
+    --primary: oklch(0.68 0.15 160);
+    --primary-foreground: oklch(0.12 0.02 160);
+    --secondary: oklch(0.25 0.025 160);
+    --secondary-foreground: oklch(0.96 0.012 85);
+    --muted: oklch(0.25 0.025 160);
+    --muted-foreground: oklch(0.68 0.025 85);
+    --accent: oklch(0.74 0.16 50);
+    --accent-foreground: oklch(0.15 0.02 50);
+    --highlight: oklch(0.82 0.13 85);
+    --highlight-foreground: oklch(0.18 0.03 85);
+    --surface-dark: oklch(0.13 0.03 158);
     --destructive: oklch(0.704 0.191 22.216);
-    --border: oklch(0.25 0.02 155);
-    --input: oklch(0.25 0.02 155);
-    --ring: oklch(0.65 0.2 155);
+    --border: oklch(0.28 0.025 160);
+    --input: oklch(0.28 0.025 160);
+    --ring: oklch(0.68 0.15 160);
   }
 
   * {
@@ -59,10 +66,16 @@
   html {
     @apply font-sans scroll-smooth;
   }
+  h1, h2, h3, h4 {
+    @apply font-heading;
+  }
+  .dark {
+    color-scheme: dark;
+  }
 }
 
 @theme inline {
-  --font-heading: var(--font-sans);
+  --font-heading: 'Space Grotesk Variable', 'Geist Variable', sans-serif;
   --font-sans: 'Geist Variable', sans-serif;
   --color-ring: var(--ring);
   --color-input: var(--input);
@@ -70,6 +83,9 @@
   --color-destructive: var(--destructive);
   --color-accent-foreground: var(--accent-foreground);
   --color-accent: var(--accent);
+  --color-highlight-foreground: var(--highlight-foreground);
+  --color-highlight: var(--highlight);
+  --color-surface-dark: var(--surface-dark);
   --color-muted-foreground: var(--muted-foreground);
   --color-muted: var(--muted);
   --color-secondary-foreground: var(--secondary-foreground);

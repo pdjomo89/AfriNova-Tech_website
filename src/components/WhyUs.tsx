@@ -1,6 +1,6 @@
 import { Badge } from '@/components/ui/badge';
-import { Card, CardContent } from '@/components/ui/card';
 import { Zap, Shield, Users, TrendingUp } from 'lucide-react';
+import { Reveal } from '@/components/Reveal';
 
 const reasons = [
   {
@@ -31,36 +31,43 @@ const reasons = [
 
 export function WhyUs() {
   return (
-    <section className="bg-secondary/30 py-20 md:py-28">
+    <section className="bg-surface-dark py-20 text-white md:py-28">
       <div className="mx-auto max-w-6xl px-4">
-        <div className="text-center">
-          <Badge variant="secondary" className="mb-4">
-            Why Choose Us
-          </Badge>
-          <h2 className="text-3xl font-bold tracking-tight md:text-4xl">
-            Partners in Your Success
-          </h2>
-          <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
+        <div className="grid gap-6 md:grid-cols-2 md:items-end">
+          <div>
+            <Badge className="mb-4 bg-highlight/15 text-highlight">
+              Why Choose Us
+            </Badge>
+            <h2 className="text-3xl font-bold tracking-tight md:text-4xl">
+              Partners in Your Success
+            </h2>
+          </div>
+          <p className="text-white/70 md:text-lg">
             We don't just deliver projects — we build lasting partnerships that
             drive continuous improvement.
           </p>
         </div>
 
-        <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          {reasons.map((reason) => (
-            <Card key={reason.title} className="text-center">
-              <CardContent className="pt-6">
-                <div className="mx-auto mb-4 inline-flex h-14 w-14 items-center justify-center rounded-full bg-primary/10 text-primary">
-                  <reason.icon className="h-7 w-7" />
+        <ol className="mt-14 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
+          {reasons.map((reason, i) => (
+            <li key={reason.title}>
+            <Reveal delay={i * 100} className="h-full border-t border-white/15 pt-6">
+              <div className="mb-5 flex items-center justify-between">
+                <div className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-primary/20 text-primary">
+                  <reason.icon className="h-5 w-5" />
                 </div>
-                <h3 className="mb-2 text-lg font-semibold">{reason.title}</h3>
-                <p className="text-sm text-muted-foreground">
-                  {reason.description}
-                </p>
-              </CardContent>
-            </Card>
+                <span className="font-mono text-sm text-white/40">
+                  {String(i + 1).padStart(2, '0')}
+                </span>
+              </div>
+              <h3 className="mb-2 text-lg font-semibold">{reason.title}</h3>
+              <p className="text-sm leading-relaxed text-white/65">
+                {reason.description}
+              </p>
+            </Reveal>
+            </li>
           ))}
-        </div>
+        </ol>
       </div>
     </section>
   );

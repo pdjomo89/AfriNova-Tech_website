@@ -19,6 +19,7 @@ import servicesBg from '@/assets/services-bg.jpg';
 const services = [
   {
     icon: Terminal,
+    id: 'linux',
     title: 'Linux Solutions',
     description:
       'Enterprise Linux administration, hardening, and automation. We design and manage robust Linux environments tailored to your workloads.',
@@ -34,6 +35,7 @@ const services = [
   },
   {
     icon: Container,
+    id: 'devops',
     title: 'DevOps Engineering',
     description:
       'End-to-end CI/CD pipelines, Infrastructure as Code, and containerization strategies that accelerate your delivery velocity.',
@@ -49,6 +51,7 @@ const services = [
   },
   {
     icon: Cloud,
+    id: 'cloud',
     title: 'Cloud Architecture',
     description:
       'Multi-cloud strategy and migration across AWS, GCP, and Azure. We architect scalable, cost-optimized cloud infrastructure.',
@@ -64,6 +67,7 @@ const services = [
   },
   {
     icon: Activity,
+    id: 'sre',
     title: 'SRE & Observability',
     description:
       'Build, maintain, and monitor production pipelines with SRE best practices. We implement SLIs, SLOs, and incident response frameworks.',
@@ -94,7 +98,8 @@ export function ServicesPage() {
           {services.map((service, index) => (
             <Card
               key={service.title}
-              className="overflow-hidden"
+              id={service.id}
+              className="scroll-mt-24 overflow-hidden"
             >
               <div className={`grid md:grid-cols-2 ${index % 2 === 1 ? 'md:[direction:rtl]' : ''}`}>
                 {/* Info side */}

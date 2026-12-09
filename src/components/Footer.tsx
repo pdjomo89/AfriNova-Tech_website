@@ -21,7 +21,7 @@ import logoDark from '@/assets/logo-dark.svg';
 
 export function Footer() {
   return (
-    <footer className="border-t bg-[oklch(0.15_0.03_155)] text-white">
+    <footer className="border-t bg-surface-dark text-white">
       <div className="mx-auto max-w-6xl px-4 py-12">
         <div className="grid gap-8 md:grid-cols-3">
           <div>
@@ -34,7 +34,7 @@ export function Footer() {
             </p>
             <a
               href="mailto:info@afrinovatech.net"
-              className="mt-3 inline-flex items-center gap-2 text-sm text-white/60 transition-colors hover:text-primary"
+              className="mt-3 inline-flex items-center gap-2 text-sm text-white/60 transition-colors hover:text-highlight"
             >
               <Mail className="h-4 w-4" />
               info@afrinovatech.net
@@ -44,7 +44,7 @@ export function Footer() {
                 href="https://facebook.com/afrinovatech"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-white/70 transition-colors hover:bg-primary hover:text-white"
+                className="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-white/70 transition-colors hover:bg-highlight hover:text-highlight-foreground"
               >
                 <FacebookIcon className="h-4 w-4" />
               </a>
@@ -52,7 +52,7 @@ export function Footer() {
                 href="https://linkedin.com/company/afrinovatech"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-white/70 transition-colors hover:bg-primary hover:text-white"
+                className="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 text-white/70 transition-colors hover:bg-highlight hover:text-highlight-foreground"
               >
                 <LinkedinIcon className="h-4 w-4" />
               </a>
@@ -63,22 +63,22 @@ export function Footer() {
             <h4 className="mb-3 font-semibold text-white">Services</h4>
             <ul className="space-y-2 text-sm text-white/60">
               <li>
-                <Link to="/services" className="hover:text-primary transition-colors">
+                <Link to="/services" className="hover:text-highlight transition-colors">
                   Linux Solutions
                 </Link>
               </li>
               <li>
-                <Link to="/services" className="hover:text-primary transition-colors">
+                <Link to="/services" className="hover:text-highlight transition-colors">
                   DevOps Engineering
                 </Link>
               </li>
               <li>
-                <Link to="/services" className="hover:text-primary transition-colors">
+                <Link to="/services" className="hover:text-highlight transition-colors">
                   Cloud Architecture
                 </Link>
               </li>
               <li>
-                <Link to="/services" className="hover:text-primary transition-colors">
+                <Link to="/services" className="hover:text-highlight transition-colors">
                   SRE & Observability
                 </Link>
               </li>
@@ -89,17 +89,17 @@ export function Footer() {
             <h4 className="mb-3 font-semibold text-white">Company</h4>
             <ul className="space-y-2 text-sm text-white/60">
               <li>
-                <Link to="/about" className="hover:text-primary transition-colors">
+                <Link to="/about" className="hover:text-highlight transition-colors">
                   About Us
                 </Link>
               </li>
               <li>
-                <Link to="/contact" className="hover:text-primary transition-colors">
+                <Link to="/contact" className="hover:text-highlight transition-colors">
                   Contact
                 </Link>
               </li>
               <li>
-                <Link to="/careers" className="hover:text-primary transition-colors">
+                <Link to="/careers" className="hover:text-highlight transition-colors">
                   Careers
                 </Link>
               </li>

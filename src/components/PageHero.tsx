@@ -18,7 +18,7 @@ export function PageHero({ badge, title, description, backgroundImage }: PageHer
           className="h-full w-full object-cover"
         />
         {/* Dark + green tint overlay */}
-        <div className="absolute inset-0 bg-[oklch(0.15_0.04_155)] opacity-75" />
+        <div className="absolute inset-0 bg-surface-dark/80" />
         {/* Gradient fade at bottom */}
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-background" />
       </div>
